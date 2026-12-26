@@ -1,0 +1,16 @@
+{
+  "base_url": "https://whatimissed.github.io/quiet-notes",
+  "title": "醒来并咆哮｜帕帕吉萨桑对话录",
+  "subtitle": "Wake Up and Roar - Satsang with Papaji",
+  "author": "H.W.L. Poonja (Papaji)",
+  "description": "《Wake Up and Roar》中文朗读私人播客，保留帕帕吉最直接、不妥协的不二问答与洞见。",
+  "language": "zh-cn",
+  "cover": "cover.jpg",
+  "episodes": [
+    {
+      "id": "ep01",
+      "title": "第01章 自由的呼喊（The Cry of Freedom）",
+      "pub_date": "Sat, 26 Dec 2026 16:00:00 -0700"
+    }
+  ]
+}
