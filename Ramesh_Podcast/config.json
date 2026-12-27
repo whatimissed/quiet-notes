@@ -46,6 +46,46 @@
       "audio_file": "ep05.mp3",
       "pub_date": "Sat, 26 Dec 2026 23:05:00 -0700",
       "notes_file": "notes/ep05.txt"
+    },
+    {
+      "id": "ep06",
+      "title": "第06集 显化（三）：神圣催眠与宿命",
+      "description": "《Who Cares?!》第3章《显化》（三）：镜中倒影与神圣催眠、受孕即盖章的宿命、特蕾莎修女与精神变态者同出源头，以及接纳与臣服的底线。",
+      "audio_file": "ep06.mp3",
+      "pub_date": "Sat, 26 Dec 2026 23:10:00 -0700",
+      "notes_file": "notes/ep06.txt"
+    },
+    {
+      "id": "ep07",
+      "title": "第07集 显化（四）：编程、习气与电脑",
+      "description": "《Who Cares?!》第3章《显化》（四）：小我并无宿命、基因与环境制约、电脑与神的输入、新制约修正旧制约，以及勇敢圣人与胆怯圣人的寓言。",
+      "audio_file": "ep07.mp3",
+      "pub_date": "Sat, 26 Dec 2026 23:15:00 -0700",
+      "notes_file": "notes/ep07.txt"
+    },
+    {
+      "id": "ep08",
+      "title": "第08集 显化（五）：情绪与宇宙大电影",
+      "description": "《Who Cares?!》第3章《显化》（五）：圣人的愤怒与恐惧、马哈拉吉前一秒动怒下一秒大笑、基本反应与小我卷入，以及早已拍完的宇宙大电影。",
+      "audio_file": "ep08.mp3",
+      "pub_date": "Sat, 26 Dec 2026 23:20:00 -0700",
+      "notes_file": "notes/ep08.txt"
+    },
+    {
+      "id": "ep09",
+      "title": "第09集 小我（一）：束缚、解脱与无我之境",
+      "description": "《Who Cares?!》第4章《小我》（一）：小我即束缚、是谁创造了小我、十位圣人为何各不相同、在清醒中拥有熟睡的安宁，以及分离的幻象。",
+      "audio_file": "ep09.mp3",
+      "pub_date": "Sat, 26 Dec 2026 23:25:00 -0700",
+      "notes_file": "notes/ep09.txt"
+    },
+    {
+      "id": "ep10",
+      "title": "第10集 小我（二）：自由感与自由意志",
+      "description": "《Who Cares?!》第4章《小我》（二）：不是电脑而是自由本身、摆脱卷入的自由、小我为何觉得失去了自由，以及“愿祢的旨意成就”与“想做什么就做什么”为何毫不矛盾。",
+      "audio_file": "ep10.mp3",
+      "pub_date": "Sat, 26 Dec 2026 23:30:00 -0700",
+      "notes_file": "notes/ep10.txt"
     }
   ]
 }
