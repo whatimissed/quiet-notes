@@ -1,0 +1,19 @@
+{
+  "base_url": "https://whatimissed.github.io/quiet-notes/Ramesh_Podcast",
+  "title": "谁在乎呢？｜拉马虚不二对话录",
+  "subtitle": "Who Cares?! The Unique Teaching of Ramesh S. Balsekar",
+  "author": "Ramesh S. Balsekar",
+  "description": "《Who Cares?!》中文朗读私人播客，拉马虚·巴尔塞卡关于意识、无做者感与日常生活的犀利不二问答。",
+  "language": "zh-cn",
+  "cover": "cover.jpg",
+  "episodes": [
+    {
+      "id": "ep01",
+      "title": "第01集 谁在乎呢？与初次听闻教导（上）",
+      "description": "《Who Cares?!》开篇寓言与第1章（上）：谁在乎呢、接纳小我与虎口之头、忘掉教导、始于虔诚、无个体的做者、火药与湿煤、生命毫无价值，以及不吊胡萝卜。",
+      "audio_file": "ep01.mp3",
+      "pub_date": "Sat, 26 Dec 2026 22:45:00 -0700",
+      "notes_file": "notes/ep01.txt"
+    }
+  ]
+}
