@@ -14,6 +14,38 @@
       "audio_file": "ep01.mp3",
       "pub_date": "Sat, 26 Dec 2026 22:45:00 -0700",
       "notes_file": "notes/ep01.txt"
+    },
+    {
+      "id": "ep02",
+      "title": "第02集 初次听闻教导（下）",
+      "description": "《Who Cares?!》第1章（下）：清晰还是困惑、神圣的玩笑与电器比喻、全然倾听的宿命、没有“某个人”能够开悟，以及一百万美元还是开悟。",
+      "audio_file": "ep02.mp3",
+      "pub_date": "Sat, 26 Dec 2026 22:50:00 -0700",
+      "notes_file": "notes/ep02.txt"
+    },
+    {
+      "id": "ep03",
+      "title": "第03集 意识即一切",
+      "description": "《Who Cares?!》第2章全章：黄金与手镯、静止的意识与流动的意识、“纯我”与“我在”的分辨、一切皆概念唯有当下，以及信心失落后的道德与宗教。",
+      "audio_file": "ep03.mp3",
+      "pub_date": "Sat, 26 Dec 2026 22:55:00 -0700",
+      "notes_file": "notes/ep03.txt"
+    },
+    {
+      "id": "ep04",
+      "title": "第04集 显化（一）",
+      "description": "《Who Cares?!》第3章《显化》（一）：人类只是客体之一、源头之内的倒影、阿什塔瓦克拉的镜子与陶罐之喻，以及显化为何既真实又虚幻。",
+      "audio_file": "ep04.mp3",
+      "pub_date": "Sat, 26 Dec 2026 23:00:00 -0700",
+      "notes_file": "notes/ep04.txt"
+    },
+    {
+      "id": "ep05",
+      "title": "第05集 显化（二）：影子、二元与时空",
+      "description": "《Who Cares?!》第3章《显化》（二）：阳光下的影子与来回摇摆、二元性与二元对立的区别、开悟是从二元对立回归二元性，以及梦境与时空。",
+      "audio_file": "ep05.mp3",
+      "pub_date": "Sat, 26 Dec 2026 23:05:00 -0700",
+      "notes_file": "notes/ep05.txt"
     }
   ]
 }
