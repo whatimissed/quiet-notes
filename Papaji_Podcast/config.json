@@ -1,5 +1,5 @@
 {
-"base_url": "https://whatimissed.github.io/quiet-notes/Papaji_Podcast",
+  "base_url": "https://whatimissed.github.io/quiet-notes/Papaji_Podcast",
   "title": "醒来并咆哮｜帕帕吉萨桑对话录",
   "subtitle": "Wake Up and Roar - Satsang with Papaji",
   "author": "H.W.L. Poonja (Papaji)",
@@ -11,6 +11,51 @@
       "id": "ep01",
       "title": "第01章 自由的呼喊（The Cry of Freedom）",
       "pub_date": "Sat, 26 Dec 2026 16:00:00 -0700"
+    },
+    {
+      "id": "ep02",
+      "title": "第02集 净化 & 你是谁？（上）",
+      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0700"
+    },
+    {
+      "id": "ep03",
+      "title": "第03集 你是谁？（下）",
+      "pub_date": "Sat, 26 Dec 2026 17:15:00 -0700"
+    },
+    {
+      "id": "ep04",
+      "title": "第04集 怀疑、恐惧与障碍（一）",
+      "pub_date": "Sat, 26 Dec 2026 17:20:00 -0700"
+    },
+    {
+      "id": "ep05",
+      "title": "第05集 怀疑、恐惧与障碍（二）",
+      "pub_date": "Sat, 26 Dec 2026 17:25:00 -0700"
+    },
+    {
+      "id": "ep06",
+      "title": "第06集 怀疑、恐惧与障碍（完）",
+      "pub_date": "Sat, 26 Dec 2026 17:30:00 -0700"
+    },
+    {
+      "id": "ep07",
+      "title": "第07集 头脑与杀死小我",
+      "pub_date": "Sat, 26 Dec 2026 17:35:00 -0700"
+    },
+    {
+      "id": "ep08",
+      "title": "第08集 思考与空性（上）",
+      "pub_date": "Sat, 26 Dec 2026 17:40:00 -0700"
+    },
+    {
+      "id": "ep09",
+      "title": "第09集 思考与空性（下）",
+      "pub_date": "Sat, 26 Dec 2026 17:45:00 -0700"
+    },
+    {
+      "id": "ep10",
+      "title": "第10集 修行与冥想（上）",
+      "pub_date": "Sat, 26 Dec 2026 17:50:00 -0700"
     }
   ]
 }
