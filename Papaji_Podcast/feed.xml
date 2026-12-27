@@ -4,12 +4,12 @@
      xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>醒来并咆哮｜帕帕吉萨桑对话录</title>
-    <link>https://whatimissed.github.io/quiet-notes</link>
+    <link>https://whatimissed.github.io/quiet-notes/Papaji_Podcast</link>
     <language>zh-cn</language>
     <itunes:author>H.W.L. Poonja (Papaji)</itunes:author>
     <itunes:subtitle>Wake Up and Roar - Satsang with Papaji</itunes:subtitle>
     <description>《Wake Up and Roar》中文朗读私人播客，保留帕帕吉最直接、不妥协的不二问答与洞见。</description>
-    <itunes:image href="https://whatimissed.github.io/quiet-notes/cover.jpg" />
+    <itunes:image href="https://whatimissed.github.io/quiet-notes/Papaji_Podcast/cover.jpg" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>serial</itunes:type>
@@ -17,7 +17,7 @@
       <title>第01章 自由的呼喊（The Cry of Freedom）</title>
       <guid isPermaLink="false">papaji-wake-up-and-roar-ep01</guid>
       <pubDate>Sat, 26 Dec 2026 16:00:00 -0700</pubDate>
-      <enclosure url="https://whatimissed.github.io/quiet-notes/episodes/ep01.m4a" length="15187490" type="audio/mp4" />
+      <enclosure url="https://whatimissed.github.io/quiet-notes/Papaji_Podcast/episodes/ep01.m4a" length="15187490" type="audio/mp4" />
       <itunes:duration>00:12:36</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
