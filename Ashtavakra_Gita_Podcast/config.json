@@ -1,0 +1,41 @@
+{
+  "base_url": "https://whatimissed.github.io/quiet-notes/Ashtavakra_Gita_Podcast",
+  "title": "阿什塔瓦克拉之歌｜巴特·马歇尔译本",
+  "subtitle": "Ashtavakra Gita (Translated by Bart Marshall)",
+  "author": "Ashtavakra / Bart Marshall",
+  "description": "《Ashtavakra Gita》（Bart Marshall 译本）完整中文朗读私人播客，古印度最直接纯粹的不二论经典，供睡前静心聆听。",
+  "language": "zh-cn",
+  "cover": "cover.jpg",
+  "episodes": [
+    {
+      "id": "ep01",
+      "title": "第 01 集｜觉知的觉醒与欢喜",
+      "pub_date": "Mon, 28 Dec 2026 22:30:00 -0800",
+      "summary": "包含译者序、导言、第一章（1.1–1.20）及第二章（2.1–2.6）：从贾纳卡王求教解脱之道切入，阿什塔瓦克拉直指纯然觉知与见证者本性，贾纳卡王闻言豁然领悟。"
+    },
+    {
+      "id": "ep02",
+      "title": "第 02 集｜无垠之海与放下执着",
+      "pub_date": "Mon, 28 Dec 2026 22:35:00 -0800",
+      "summary": "包含第二章（2.7–2.25）、第三至十章及第十一章（11.1–11.6）：以无垠之海与浪花之喻舒展本我觉悟，层层剥离欲望与二元执着。"
+    },
+    {
+      "id": "ep03",
+      "title": "第 03 集｜安住此处与真正的知者",
+      "pub_date": "Mon, 28 Dec 2026 22:40:00 -0800",
+      "summary": "包含第十一章（11.7–11.8）与第十二至十七章：贾纳卡王回应以安住此处、快乐与安详之境，阿什塔瓦克拉再以空性、放下努力直指究竟。"
+    },
+    {
+      "id": "ep04",
+      "title": "第 04 集｜宁静与纯粹的不二（上）",
+      "pub_date": "Mon, 28 Dec 2026 22:45:00 -0800",
+      "summary": "包含第十八章（18.1–18.74）：纯粹不二论的宏大阐释，描绘超脱努力、分别、赞毁与执着的宁静之心。"
+    },
+    {
+      "id": "ep05",
+      "title": "第 05 集｜再无什么可说了",
+      "pub_date": "Mon, 28 Dec 2026 22:50:00 -0800",
+      "summary": "包含第十八章（18.75–18.100）、第十九章与第二十章：贾纳卡王以一连串揭示虚无与不在的问句消融最后一点个人身份之执，归于‘再无什么可说了’。"
+    }
+  ]
+}
